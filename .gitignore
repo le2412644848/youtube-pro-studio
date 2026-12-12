@@ -1,0 +1,56 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# 本地运行时状态、模型、缓存与下载媒体
+.ai_cache/
+.ai_models/
+Downloads/
+benchmark_outputs/
+logs/
+*.log
+*.tmp
+*.temp
+*.part
+*.aria2
+*.lnk
+
+# 媒体大文件
+*.mp4
+*.mkv
+*.webm
+*.mov
+*.avi
+*.flv
+*.mp3
+*.m4a
+*.wav
+*.flac
+*.srt
+*.ass
+*.vtt
+
+# 含个人路径、API Key 或 Cookie 的本地配置与凭据
+config.json
+cookies.txt
+.test_cookie.txt
+*.cookie*
+
+# 一次性调试与抓包实验脚本
+_html.py
+_mob.py
+douyin_sniff_worker.py
+download_douyin_sniff.py
+merge_douyin_real.py
+test_douyin_*.py
+test_merge_douyin_audio.py
+verify_douyin_gemini_direct.py
+verify_gemini_vision_agent.py
+
+# IDE / 系统垃圾文件
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
+.DS_Store
